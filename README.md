@@ -123,3 +123,4 @@ Object files and the HEX image land in the project's `dist/<configuration>/` fol
 MPLAB, PIC, AVR, XC8, and associated tool names are trademarks or registered trademarks of Microchip Technology Incorporated. This page describes the Windows build of MPLAB X IDE and is not affiliated with or endorsed by Microchip.
 
 <!-- m:0434fb192a -->
+
